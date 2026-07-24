@@ -21,6 +21,12 @@ if os.path.exists(pid_file):
     os.remove(pid_file)
 
 time.sleep(1)
-subprocess.Popen([sys.executable, os.path.join(HERE, "leaky_process.py")], start_new_session=True)
+subprocess.Popen(
+    [sys.executable, os.path.join(HERE, "leaky_process.py")],
+    start_new_session=True,
+    stdout=subprocess.DEVNULL,
+    stderr=subprocess.DEVNULL,
+    stdin=subprocess.DEVNULL,
+)
 time.sleep(1)
 print("Started a fresh instance of leaky_process")
