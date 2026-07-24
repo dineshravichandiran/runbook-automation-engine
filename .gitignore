@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+runbook_audit.log
+demo/leaky.pid
+demo/toy_service.pid
+demo/disk_scratch/

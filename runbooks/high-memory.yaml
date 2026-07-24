@@ -1,0 +1,4 @@
+name: high-memory
+problem: "Process RSS has crossed the safe threshold — likely a memory leak."
+check: demo/check_high_memory.py
+remediate: demo/fix_high_memory.py

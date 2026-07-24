@@ -1,0 +1,4 @@
+name: disk-full
+problem: "Scratch/log directory has crossed the safe disk-usage threshold."
+check: demo/check_disk_full.py
+remediate: demo/fix_disk_full.py

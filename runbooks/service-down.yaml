@@ -1,0 +1,4 @@
+name: service-down
+problem: "Service health check failed — process is unreachable or crashed."
+check: demo/check_service_down.py
+remediate: demo/fix_service_down.py
